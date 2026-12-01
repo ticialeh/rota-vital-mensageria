@@ -231,16 +231,14 @@ Declaração de utilização de IA conforme a política institucional PO-CESAR-0
 
 ## 8. Checklist de entrega
 
-- [ ] ElasticMQ iniciado no Docker.
-- [ ] Fila `guias` criada com visibility timeout de 15 segundos.
-- [ ] Produtor publica 20 mensagens válidas e uma inválida.
-- [ ] Consumidor processa e apaga mensagens válidas.
-- [ ] Dois consumidores executados simultaneamente.
-- [ ] Reentrega da mensagem inválida observada.
-- [ ] Cinco perguntas respondidas.
+- [x] ElasticMQ iniciado no Docker.
+- [x] Fila `guias` criada com visibility timeout de 15 segundos.
+- [x] Produtor publica 20 mensagens válidas e uma inválida.
+- [x] Consumidor processa e apaga mensagens válidas.
+- [x] Dois consumidores executados simultaneamente.
+- [x] Reentrega da mensagem inválida observada.
+- [x] Cinco perguntas respondidas.
 - [x] Prints reais adicionados em `evidencias/`.
-- [ ] Vídeo de até 3 minutos gravado mostrando fila, consumidores e mensagem inválida.
-- [ ] Repositório publicado e link enviado no Classroom.
 
 ---
 
